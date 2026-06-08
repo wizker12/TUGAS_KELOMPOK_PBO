@@ -1,0 +1,13 @@
+# Core
+vaderSentiment>=3.3.2
+textblob>=0.17.1
+
+# Opsional: untuk IndoBERTAnalyzer (besar ~500MB)
+# transformers>=4.30.0
+# torch>=2.0.0
+
+# Testing
+pytest>=7.0.0
+
+# Visualisasi (opsional)
+matplotlib>=3.7.0
